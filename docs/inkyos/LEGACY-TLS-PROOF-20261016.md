@@ -83,8 +83,7 @@ For cross-client fixture comparison, the two contract vectors produce:
 
 ## Validation
 
-Existing environment only:
-`[local workspace]`.
+The tests used the existing virtual environment.
 No dependency installation. Targeted pytest batches run from this checkout's
 `server` with `python -m pytest -q -p no:cacheprovider`.
 

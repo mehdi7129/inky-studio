@@ -1,8 +1,6 @@
 # System setup IPC — OS facts and contract proposed for root review
 
-Status: design only, no runtime implementation or activation authorized. OS
-checkout `[local workspace]`
-starts at `e674e96`; backend starts at `d67db9e`. The shared normative field
+Status: design only, no runtime implementation or activation authorized. The InkyOS source starts at `e674e96`; backend starts at `d67db9e`. The shared normative field
 schemas are in `ipc-contract.json`. This draft must be approved together with
 the backend wire/startup contract before any implementation.
 

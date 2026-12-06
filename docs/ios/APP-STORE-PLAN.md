@@ -18,11 +18,11 @@ separate workstreams.
 | Build 4 distribution | **Missing Compliance / Informations manquantes**, **zero assigned groups**; no Bluetooth TestFlight update is available yet |
 | Validation | Backend/TLS/GATT, Simulator and Mac–Pi radio checks passed within their documented scope. Backend and iOS CI are green for deployed source **ae61df1** and documentation commit **6f4eb30**. Real iPhone QR adoption and Wi-Fi commit/rollback remain open |
 | Encryption paperwork | Technical annex and a private official XFA draft with 49 populated fields prepared; static review companion visually checked. XFA rendering remains unverified; no signature, submission or Apple approval |
-| Public metadata | French description, promotional text, keywords, subtitle **Vos photos, sur votre cadre**, **Photo & Video** category, 2026 Inky Studio maintainer copyright and manual release saved as a draft; no public candidate submitted |
+| Public metadata | French description, promotional text, keywords, subtitle **Vos photos, sur votre cadre**, **Photo & Video** category, the copyright notice and manual release saved as a draft; no public candidate submitted |
 | App Privacy | **No Data Collected** saved in draft from the current self-hosted data-flow audit; not yet published |
 | EU trader status | App Store Connect already identifies this developer as a trader for the app; existing account declaration was not changed, details remain to verify before release |
 | Website | **https://inky-studio.netlify.app** deployed on the existing free Netlify plan; home, support and privacy verified over HTTPS, mobile layout and local links checked |
-| Support | Mehdi explicitly approved **[support address on the project website]** as the public contact |
+| Support | The support page lists the public contact |
 | Hardware | Pi Zero 2 W Rev 1.0; server candidate **0.5.0-rc.2**, source **ae61df1**, deployed with active network helper. HTTP/HTTPS, authentication, driver detection and local BlueZ registration checked; no real Wi-Fi transition qualified |
 
 Evidence: [TESTFLIGHT-DELIVERY.md](TESTFLIGHT-DELIVERY.md),
@@ -165,7 +165,7 @@ backend is included. Match the app's white/black bento style with subtle accents
 | Page | Deliverable and acceptance |
 |---|---|
 | Home `/` | Real screens, benefits, separate hardware/server requirements, local-network limitations and installation guidance. Responsive; no unsupported claim or broken download button |
-| Support `/support.html` | Setup, address/password, permissions, Face ID fallback, HEIC/iCloud, e-ink delays, offline recovery and compatibility; working contact **[support address on the project website]** |
+| Support `/support.html` | Setup, address/password, permissions, Face ID fallback, HEIC/iCloud, e-ink delays, offline recovery and compatibility; a working support contact |
 | Privacy `/confidentialite.html` | Developer/contact, device→Pi photo flow, local processing/metadata removal, Keychain, storage/deletion, support/diagnostic handling, hosting logs and effective date. Public HTTPS without login |
 
 The current app has no advertising, tracking, analytics SDK or developer photo

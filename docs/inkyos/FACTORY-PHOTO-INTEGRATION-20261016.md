@@ -6,15 +6,11 @@ this lot. The app/iOS work is separate; no iOS file changes are included here.
 
 ## Exact sources
 
-- Factory base: `eb117903cb647a14e9722d7387a41058ea8807b3`, clean source worktree
-  `[local workspace]`.
-- PHOTO/display/invitations: `9ec89d72696339cd305255ae5619606fb94aa0c6`, clean
-  source worktree `[local workspace]`.
+- Factory base: `eb117903cb647a14e9722d7387a41058ea8807b3`.
+- PHOTO/display/invitations: `9ec89d72696339cd305255ae5619606fb94aa0c6`.
   Its immediate display base is `73f65627baf38e82f9d102fb727834f275205642`.
 - Three-way common ancestor: `c31b13afdc957425571810c46230eaaf52fa5d14`.
-- Destination worktree:
-  `[local workspace]`.
-  Branch: `codex/factory-photo-integration-20261016`.
+- The integration was prepared on `codex/factory-photo-integration-20261016`.
 
 The PHOTO objects were fetched from their local source path, without remote
 network access. Existing reports under `build/photo-access-20261016` describe
@@ -59,9 +55,7 @@ owner is used to invent a canonical sharing origin.
 
 ## Validation
 
-Existing environment only:
-`[local workspace]` (Python
-3.13.15, Ruff 0.17.0). No installation or dependency changes. Each pytest batch
+The existing virtual environment used Python 3.13.15 and Ruff 0.17.0. No installation or dependency changes. Each pytest batch
 runs from this worktree's `server` using `python -m pytest -q -p no:cacheprovider`.
 Runtime data is confined to pytest temporary directories. Real listener tests
 use ephemeral loopback sockets and inert hardware/BlueZ boundaries.

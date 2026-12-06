@@ -8,7 +8,7 @@ Send photos from an iPhone to an Inky e-paper frame on your local network. Scan 
 
 | Component | Download or source |
 | --- | --- |
-| iPhone app | [Inky Studio on the App Store](https://apps.apple.com/fr/app/inky-studio/id6816637620) (France), iOS 18 or later. [1.0.1 (22) source for Xcode](https://github.com/mehdi7129/inky-studio/releases/tag/ios-v1.0.1-build22). |
+| iPhone app | [Inky Studio on the App Store](https://apps.apple.com/fr/app/inky-studio/id6816637620) (France), iOS 18 or later. [Latest iPhone source for Xcode · 1.0.1 (22)](https://github.com/mehdi7129/inky-studio/releases/tag/ios-v1.0.1-build22). |
 | Frame system | [InkyOS 2026.11.27-rc3](https://github.com/mehdi7129/inkyOS/releases/tag/2026.11.27-rc3), a Raspberry Pi image with PHOTO service 0.5.0rc4. |
 | Mac SD writer | [inkyImager 0.1.5 Universal (.dmg)](https://github.com/mehdi7129/inkyImager/releases/download/v0.1.5/inkyImager-0.1.5-Universal.dmg), macOS 14 or later, Intel and Apple Silicon. |
 
@@ -21,7 +21,7 @@ This is a free, independent project for compatible hardware. You buy the screen 
 
 ## GitHub and App Store versions
 
-Inky Studio **1.0.0 (19)** launched on the French App Store. The **1.0.1 (22)** update submitted to Apple on December 6, 2026 follows the iPhone’s preferred language across 11 localizations.
+The **1.0.1 (22)** update submitted to Apple on December 6, 2026 follows the iPhone’s preferred language across 11 localizations.
 
 The update verifies the frame before sending a pairing password over pinned HTTPS. It can reconnect to a previously paired frame and resume an interrupted photo upload. For testing the full recovery workflow, use [PHOTO 0.5.0rc6](https://github.com/mehdi7129/inky-studio/releases/tag/imager-backend-0.5.0rc6). The frame and Mac downloads above use PHOTO 0.5.0rc4.
 

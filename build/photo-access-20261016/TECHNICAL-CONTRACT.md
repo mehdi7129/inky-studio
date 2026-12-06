@@ -1,7 +1,6 @@
 # PHOTO access and invitation candidate — 2026-10-16
 
 Source-only candidate, based on `73f65627baf38e82f9d102fb727834f275205642`.
-Worktree: `[local workspace]`.
 Branch: `codex/photo-access-20261016`.
 No Pi/SD/service/image/update, iOS, BLE ownership, Phase B, main, push or deployment changed.
 

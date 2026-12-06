@@ -91,11 +91,10 @@ review au cas par cas, puis code de conformité après approbation.
 
 ## Informations confirmées et rubriques personnelles restantes
 
-1. Déclarant confirmé par Mehdi : **mainteneur Inky Studio, personne physique**, rubrique
-   A.2. Aucune société ni SIRET déclarés. Les coordonnées fournies par le titulaire
+1. La rubrique A.2 identifie le déclarant en tant que personne physique. Aucune société ni SIRET déclarés. Les coordonnées fournies par le titulaire
    ont été préremplies dans une copie locale privée. Aucun justificatif
    nominatif ni coordonnée personnelle n’est conservé dans le dépôt.
-2. Périmètre déjà demandé par Mehdi : usage personnel puis TestFlight, avant
+2. Le périmètre commence par un usage personnel puis TestFlight, avant
    publication publique de l’app. La France est conservée. L’annexe décrit
    l’app iOS finale et son backend associé ; la date de publication publique
    reste indéterminée. Ces faits ne choisissent pas à eux seuls le régime applicable.

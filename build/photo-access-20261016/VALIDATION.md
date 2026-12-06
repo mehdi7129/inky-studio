@@ -1,7 +1,7 @@
 # Validation — PHOTO access candidate
 
 Base: `73f65627baf38e82f9d102fb727834f275205642`.
-Python: existing isolated `[local workspace]`.
+The tests used an isolated Python environment.
 No package/dependency installation. All runtime data lived in pytest temporary
 directories. Real network checks used ephemeral loopback listeners only.
 
