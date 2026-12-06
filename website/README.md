@@ -24,5 +24,6 @@ messages for up to one year, except for overriding legal requirements. This is
 an operational policy for the maintainer; this static website does not automate
 mailbox deletion.
 
-Before changing the beta status or adding analytics, remote demo services, or
-forms, update the product and privacy copy to reflect the actual behavior.
+The homepage links to the public French App Store listing and the iOS source
+prerelease. The support page lists compatible frame and macOS downloads. The
+privacy page describes the published app, website and support channel.
