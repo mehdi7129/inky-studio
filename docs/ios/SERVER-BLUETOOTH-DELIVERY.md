@@ -1,7 +1,7 @@
 # Déploiement serveur Bluetooth — 0.5.0-rc.2
 
 Le **27 septembre 2026**, le candidat serveur `0.5.0-rc.2`, source
-[`ae61df1`](https://github.com/mehdi7129/inky-studio/commit/ae61df1c0f01408861ccb1210ec85986768d6784),
+[`e73f40d`](https://github.com/mehdi7129/inky-studio/commit/e73f40d6fd27cb8a3ce7aee9c0be816653728b28),
 a été déployé sur le Raspberry. Ce déploiement ne constitue ni une release
 publique ni une qualification du parcours iPhone/Wi-Fi complet. La
 [PR #11](https://github.com/mehdi7129/inky-studio/pull/11) reste draft.
@@ -11,8 +11,8 @@ publique ni une qualification du parcours iPhone/Wi-Fi complet. La
 | Élément | État vérifié après bascule |
 |---|---|
 | Service app | `inky-studio.service` actif, `MainPID=29664`, `NRestarts=0` au relevé final |
-| Chemin stable | `/home/pi/inky-studio` est un lien vers `/home/pi/inky-candidates/bluetooth-rc2-ae61df1` |
-| Ancien code | `/home/pi/inky-backups/pre-bluetooth-rc2-ae61df1` |
+| Chemin stable | `/home/pi/inky-studio` est un lien vers `/home/pi/inky-candidates/bluetooth-rc2-e73f40d` |
+| Ancien code | `/home/pi/inky-backups/pre-bluetooth-rc2-e73f40d` |
 | Données | Chemin conservé : `/var/lib/inky-studio` ; aucun contenu lu, copié ou restauré par le script opérateur |
 | Helper | `inky-network.service` actif ; installation et permissions existantes conservées |
 | iOS disponible | TestFlight `1.0.0 (3)` ; le build Bluetooth 4 attend toujours la conformité Apple et n'a aucun groupe |
@@ -67,7 +67,7 @@ réussite : son préflight refuse une production déjà devenue un lien.
   Ces propriétés sont des agrégats publics. Leur corrélation pendant une
   maintenance sans autre banc concurrent étaye l'enregistrement du candidat ;
   elle ne prouve pas un échange radio, une connexion iPhone ou un scan du QR.
-- CI backend et iOS du commit `ae61df1` : **SUCCESS**. Les bancs antérieurs
+- CI backend et iOS du commit `e73f40d` : **SUCCESS**. Les bancs antérieurs
   [Mac/Pi et backend isolé](reviews/2026-09-27-bluetooth/README.md) complètent ces
   contrôles, avec leurs limites propres.
 
