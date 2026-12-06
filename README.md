@@ -8,7 +8,7 @@ Send photos from an iPhone to an Inky e-paper frame on your local network. Scan 
 
 | Component | Download or source |
 | --- | --- |
-| iPhone app | [Inky Studio 1.0.1 (20) for Xcode](https://github.com/mehdi7129/inky-studio/releases/tag/ios-v1.0.1-build20), iOS 18 or later. Public source prerelease. |
+| iPhone app | [Inky Studio on the App Store](https://apps.apple.com/fr/app/inky-studio/id6816637620) (France), iOS 18 or later. [1.0.1 (22) source for Xcode](https://github.com/mehdi7129/inky-studio/releases/tag/ios-v1.0.1-build22). |
 | Frame system | [InkyOS 2026.11.27-rc3](https://github.com/mehdi7129/inkyOS/releases/tag/2026.11.27-rc3), a Raspberry Pi image with PHOTO service 0.5.0rc4. |
 | Mac SD writer | [inkyImager 0.1.5 Universal (.dmg)](https://github.com/mehdi7129/inkyImager/releases/download/v0.1.5/inkyImager-0.1.5-Universal.dmg), macOS 14 or later, Intel and Apple Silicon. |
 
@@ -21,11 +21,11 @@ This is a free, independent project for compatible hardware. You buy the screen 
 
 ## GitHub and App Store versions
 
-Build 20 is the open-source release for people building with Xcode. The GitHub download contains source and a Python wheel for developers. For the separate iOS 1.0.0 distribution checkpoint, see [build 19 and its provenance](docs/releases/ios-v1.0.0-build19.md).
+Inky Studio **1.0.0 (19)** launched on the French App Store. The **1.0.1 (22)** update submitted to Apple on December 6, 2026 follows the iPhone’s preferred language across 11 localizations.
 
-Build 20 follows the system language in 11 localizations. It moves password-based QR pairing to pinned HTTPS after an anonymous identity check, restores saved frame access and lets you explicitly resume an interrupted upload. The complete recovery workflow uses the companion PHOTO service **0.5.0rc5**. The links above still deliver the existing inkyImager and InkyOS packages with service **0.5.0rc4**. A frame that cannot prove its HTTPS identity prompts for a frame software update.
+The update verifies the frame before sending a pairing password over pinned HTTPS. It can reconnect to a previously paired frame and resume an interrupted photo upload. For testing the full recovery workflow, use [PHOTO 0.5.0rc6](https://github.com/mehdi7129/inky-studio/releases/tag/imager-backend-0.5.0rc6). The frame and Mac downloads above use PHOTO 0.5.0rc4.
 
-See the [build 20 release notes](docs/releases/ios-v1.0.1-build20.md) for compatibility, test results and physical checks still to run.
+See the [build 22 release notes](docs/releases/ios-v1.0.1-build22.md) for the exact App Store source commit, compatible frame software and test coverage.
 
 ## Build and contribute
 
@@ -35,6 +35,10 @@ See the [build 20 release notes](docs/releases/ios-v1.0.1-build20.md) for compat
 - [Ecosystem guide](docs/ECOSYSTEM.md) for source tags and licenses across all three projects.
 
 Community contributions are welcome via GitHub issues and pull requests. Please test with synthetic QR and photo data.
+
+## Thanks to Pimoroni
+
+I started making these photo frames as gifts using Inky Impression displays. Thanks to the Pimoroni team for the encouragement and for adding Inky Studio to the community projects in the Inky library README. It means a lot to see this little project listed there. [Pimoroni’s Inky library](https://github.com/pimoroni/inky#other-resources)
 
 ## Support and license
 

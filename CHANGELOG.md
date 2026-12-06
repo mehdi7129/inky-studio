@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres
 to [Semantic Versioning](https://semver.org/).
 
+## [iOS 1.0.1 (22)] - 2026-12-06
+
+- Carry the 11 iPhone interface localizations into the App Store update and clarify localized pairing and permission prompts.
+- Use PHOTO 0.5.0rc6 for testing recovery, including reconnection through a configured local mDNS address and resuming interrupted uploads.
+- Publish the Xcode source with [build 22 provenance and compatibility notes](docs/releases/ios-v1.0.1-build22.md).
+
 ## [iOS 1.0.1 (20) / PHOTO 0.5.0rc5]
 
 - Follow the iPhone system language in 11 localizations.

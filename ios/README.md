@@ -4,8 +4,8 @@ Native SwiftUI companion for Inky Studio, iOS 18+. Photo transfer requires a Ras
 
 ## Source releases
 
-Build **1.0.1 (20)** is the current GitHub source prerelease. See the [release notes](../docs/releases/ios-v1.0.1-build20.md) and the [build 19 distribution record](../docs/releases/ios-v1.0.0-build19.md).
-In a fresh checkout, use the release tag to reproduce that source.
+Build **1.0.1 (22)** is the current GitHub source prerelease. See the [release notes and App Store build provenance](../docs/releases/ios-v1.0.1-build22.md).
+In a fresh checkout, use the `ios-v1.0.1-build22` tag.
 
 ## Run
 
@@ -21,8 +21,8 @@ xcodebuild build -project ios/InkyStudio.xcodeproj -scheme InkyStudio \
 ```
 
 Keep the phone and frame on the same LAN. Allow camera and local network access,
-then scan the frame QR or a PHOTO invitation. Build 20 uses the iPhone language
-automatically among its 11 localizations.
+then scan the frame QR or a PHOTO invitation. The app follows the iPhone’s
+preferred language across 11 localizations.
 
 For a physical device or a fork, set your own signing team and unique bundle ID
 in the InkyStudio target. Keep `ios/project.yml` in sync if you regenerate the
@@ -61,7 +61,7 @@ Existing PHOTO invitation QRs already carry the frame identity and TLS pin.
 
 After an interrupted upload, reopen the import sheet to resume or discard its
 protected draft. Resume is an explicit action and stays bound to the selected
-frame and device. Full receipt lookup needs PHOTO service 0.5.0rc5.
+frame and device. Use PHOTO 0.5.0rc6 to test the full recovery workflow.
 
 ## Tests and visual checks
 
