@@ -21,7 +21,7 @@ This is a free, independent project for compatible hardware. You buy the screen 
 
 ## GitHub and App Store versions
 
-The **1.0.1 (22)** update submitted to Apple on December 6, 2026 follows the iPhone’s preferred language across 11 localizations.
+Inky Studio **1.0.1 (22)** is available on the French App Store and follows the iPhone’s preferred language across 11 localizations.
 
 The update verifies the frame before sending a pairing password over pinned HTTPS. It can reconnect to a previously paired frame and resume an interrupted photo upload. For testing the full recovery workflow, use [PHOTO 0.5.0rc6](https://github.com/mehdi7129/inky-studio/releases/tag/imager-backend-0.5.0rc6). The frame and Mac downloads above use PHOTO 0.5.0rc4.
 

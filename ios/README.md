@@ -4,7 +4,7 @@ Native SwiftUI companion for Inky Studio, iOS 18+. Photo transfer requires a Ras
 
 ## Source releases
 
-Build **1.0.1 (22)** is the current GitHub source prerelease. See the [release notes and App Store build provenance](../docs/releases/ios-v1.0.1-build22.md).
+Build **1.0.1 (22)** is available on the French App Store. GitHub hosts the source release. See the [release notes and App Store build provenance](../docs/releases/ios-v1.0.1-build22.md).
 In a fresh checkout, use the `ios-v1.0.1-build22` tag.
 
 ## Run

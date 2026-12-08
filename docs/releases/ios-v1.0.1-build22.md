@@ -1,6 +1,6 @@
 # Inky Studio for iPhone 1.0.1 (22)
 
-The App Store update submitted on December 6, 2026 adds 11 interface localizations to the French launch. Inky Studio follows the iPhone’s preferred language in Arabic, English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish and Traditional Chinese.
+Version 1.0.1 is available on the French App Store with 11 interface localizations. Inky Studio follows the iPhone’s preferred language in Arabic, English, French, German, Italian, Japanese, Korean, Portuguese, Simplified Chinese, Spanish and Traditional Chinese.
 
 - Scan the frame’s QR and unlock access with Face ID or your iPhone passcode. Password-based pairing verifies the frame before sending the password over pinned HTTPS.
 - Reconnect to a previously paired frame after a restart or a local address change when a verified address is available.

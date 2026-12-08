@@ -15,7 +15,7 @@ before installing on a new screen. The generic image is a prerelease.
 
 | Component | Released source | License for project code |
 |---|---|---|
-| SwiftUI app 1.0.1 (22) | [Public source prerelease](releases/ios-v1.0.1-build22.md) | [MIT](../LICENSE) |
+| SwiftUI app 1.0.1 (22) | [Public source release](releases/ios-v1.0.1-build22.md) | [MIT](../LICENSE) |
 | PHOTO service 0.5.0rc6 | [Backend source and wheel](https://github.com/mehdi7129/inky-studio/releases/tag/imager-backend-0.5.0rc6) | [MIT](../LICENSE) |
 | SwiftUI app 1.0.1 (20) and PHOTO service 0.5.0rc5 | [Public source prerelease](releases/ios-v1.0.1-build20.md) | [MIT](../LICENSE) |
 | SwiftUI app 1.0.0 (19) | [iOS source snapshot](https://github.com/mehdi7129/inky-studio/tree/ios-v1.0.0-build19/ios) with [build provenance](releases/ios-v1.0.0-build19.json) | [MIT](../LICENSE) |

@@ -25,5 +25,5 @@ an operational policy for the maintainer; this static website does not automate
 mailbox deletion.
 
 The homepage links to the public French App Store listing and the iOS source
-prerelease. The support page lists compatible frame and macOS downloads. The
+release. The support page lists compatible frame and macOS downloads. The
 privacy page describes the published app, website and support channel.
